@@ -1,0 +1,71 @@
+{
+  "catalog": {
+    "osm_shanghai": {
+      "url": "https://download.geofabrik.de/asia/china/shanghai.html",
+      "terms": "https://www.openstreetmap.org/copyright"
+    },
+    "cop_dem": {
+      "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "kind": "DSM"
+    },
+    "poly_haven": {
+      "url": "https://polyhaven.com/",
+      "terms": "https://polyhaven.com/license"
+    },
+    "ambientcg": {
+      "url": "https://ambientcg.com/",
+      "terms": "https://docs.ambientcg.com/license/"
+    }
+  },
+  "asset_record_fields": [
+    "asset_id",
+    "author",
+    "source_url",
+    "retrieved_utc",
+    "license",
+    "attribution",
+    "source_crs",
+    "vertical_datum",
+    "accuracy_or_resolution",
+    "relative_path",
+    "sha256"
+  ],
+  "used_assets": [
+    {
+      "asset_id": "SH_OSM_STAGE1",
+      "source_url": "https://download.geofabrik.de/asia/china/shanghai/shanghai-261120.osm.pbf",
+      "author": "OpenStreetMap contributors / Geofabrik",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors | https://www.openstreetmap.org/copyright",
+      "source_crs": "EPSG:4326",
+      "vertical_datum": "OSM feature tags as mapped",
+      "accuracy_or_resolution": "community mapping; no site survey accuracy claim",
+      "retrieved_utc": "2026-11-21T13:33:21.006034+00:00",
+      "sha256": "857cbdb881a77ff50b45c3fd9996b1bd2bd7a1baa25af5589ce768a7c73e6cb3",
+      "relative_path": "01_gis/raw/shanghai.osm.pbf"
+    },
+    {
+      "asset_id": "SH_COP_DEM30",
+      "source_url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E121_00_DEM/Copernicus_DSM_COG_10_N31_00_E121_00_DEM.tif",
+      "author": "DLR / Airbus / European Union / ESA",
+      "license": "Copernicus DEM GLO-30 free and open licence",
+      "attribution": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+      "source_crs": "EPSG:4326",
+      "vertical_datum": "EGM2008",
+      "accuracy_or_resolution": "one arc-second DSM; resampled 30 m working lattice",
+      "retrieved_utc": "2026-11-21T13:33:35.186503+00:00",
+      "sha256": "c8b1ab03039848d4a6e8d219a96eff25ea1de9eca92b56d563a60b2da815ac9c",
+      "relative_path": "01_gis/raw/Copernicus_DSM_COG_10_N31_00_E121_00_DEM.tif"
+    },
+    {
+      "asset_id": "SH_BUND_WALL_DESIGN",
+      "author": "上海市水务局",
+      "document": "沪汛部〔2024〕345号，附件1，第4段",
+      "source_url": "https://swj.sh.gov.cn/swyw/20240812/5d55065d81ab4d2299cb718f0349dcd8.html",
+      "vertical_datum": "上海吴淞高程",
+      "application": "design crest reference only",
+      "design_crest_m": 6.9,
+      "assumed_scenario_water_m": 2.8
+    }
+  ]
+}

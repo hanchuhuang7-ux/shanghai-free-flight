@@ -1,0 +1,301 @@
+{
+  "edition": "v3-pages.1",
+  "metersPerUnit": 1,
+  "axis": "Three.js Y up: (Blender x, Blender z, -Blender y)",
+  "chunks": [
+    {
+      "file": "pudong_towers.glb",
+      "kind": "architecture",
+      "packet": {
+        "path": "assets/draco/pudong_towers.glb.gz",
+        "codec": "gzip",
+        "bytes": 1472484,
+        "sha256": "7f54652c59a31cfe7c078458b2e9c78a27934a388a56fd1dfc7962ac82fb18d1",
+        "decodedBytes": 1714120,
+        "decodedSHA256": "84dce5689cca804fd351c57097da886d3c55a3c0db65ae85909e250cd8291430"
+      }
+    },
+    {
+      "file": "pudong_waterfront.glb",
+      "kind": "architecture",
+      "packet": {
+        "path": "assets/draco/pudong_waterfront.glb.gz",
+        "codec": "gzip",
+        "bytes": 1451724,
+        "sha256": "ba488f56d2b1822b9bbfdca182e75f91d1c69cffe5b744dca163104369a420f7",
+        "decodedBytes": 1791196,
+        "decodedSHA256": "5a1b795b7cbf9dbce6eafd5b5cd90e7fcf3650ea9ae9366eb39708958f667ba3"
+      }
+    },
+    {
+      "file": "puxi_landmarks.glb",
+      "kind": "architecture",
+      "packet": {
+        "path": "assets/draco/puxi_landmarks.glb.gz",
+        "codec": "gzip",
+        "bytes": 8902098,
+        "sha256": "0e04f049baff790198d841585e39ab66dc5b541f2020690f4cc981ffcb8d6667",
+        "decodedBytes": 12501388,
+        "decodedSHA256": "80273d874639bc96f4bf0a726195dfa451782033a7799e7db9046e72de20a6fb"
+      }
+    },
+    {
+      "file": "bund_south.glb",
+      "kind": "architecture",
+      "packet": {
+        "path": "assets/draco/bund_south.glb.gz",
+        "codec": "gzip",
+        "bytes": 2330374,
+        "sha256": "40d7eb88034c19e493403b3b26a3bda81d97119059a91fbbf5b208b06adbbf6b",
+        "decodedBytes": 3198296,
+        "decodedSHA256": "43264e20c5138721acff2bf6bec05a035c9fc2a6c1ab79a292fde5acf77fb6cb"
+      }
+    },
+    {
+      "file": "bund_north.glb",
+      "kind": "architecture",
+      "packet": {
+        "path": "assets/draco/bund_north.glb.gz",
+        "codec": "gzip",
+        "bytes": 4279254,
+        "sha256": "8a6be8741d2aa3525ce986d23e7e0d9da42c1bf0c7c26434d1d0817d99442e26",
+        "decodedBytes": 6432936,
+        "decodedSHA256": "e2c6546d89ce108bfcf71746a998735ece413f8e16a1a191676b6e382ee58667"
+      }
+    },
+    {
+      "file": "district_river_south.glb",
+      "kind": "district",
+      "packet": {
+        "path": "assets/draco/district_river_south.glb.gz",
+        "codec": "gzip",
+        "bytes": 771904,
+        "sha256": "98623a39927eb7c6d4052b40f2d3774a3ee50cc260deb0ee84105ef38f3a12d8",
+        "decodedBytes": 868716,
+        "decodedSHA256": "3007b13a109bcbaca6f826b4ec07a3ce8a6ab0a320378e40ab142235259ddc8e"
+      }
+    },
+    {
+      "file": "district_river_north.glb",
+      "kind": "district",
+      "packet": {
+        "path": "assets/draco/district_river_north.glb.gz",
+        "codec": "gzip",
+        "bytes": 678647,
+        "sha256": "9323e18bcced9687d279dbfe6a1503c1562ad3d1b75e7dd778170e6faa75f731",
+        "decodedBytes": 762172,
+        "decodedSHA256": "648e944127587da4b8a28951a33b154ffcd8c40c93e11870df52b0f037238333"
+      }
+    },
+    {
+      "file": "district_west_south.glb",
+      "kind": "district",
+      "packet": {
+        "path": "assets/draco/district_west_south.glb.gz",
+        "codec": "gzip",
+        "bytes": 2056939,
+        "sha256": "6ed8cb364668c0dd288767e0e59385e55e4fc06d407ecb51ef314aa8790e6e06",
+        "decodedBytes": 2233224,
+        "decodedSHA256": "0ffcde2279d570e1496e56954eb6837a702ac6c21d3a475b747bca29bfe6e8f5"
+      }
+    },
+    {
+      "file": "district_west_north.glb",
+      "kind": "district",
+      "packet": {
+        "path": "assets/draco/district_west_north.glb.gz",
+        "codec": "gzip",
+        "bytes": 1188610,
+        "sha256": "b6afc166d555be10afce66e4177141b88c57f27d5b6392eb327d0b09f92eccf9",
+        "decodedBytes": 1306404,
+        "decodedSHA256": "2fa4fca373d3c9ffafcc801890213f4c5017c95a48c52bf0129dbea4828e34a1"
+      }
+    },
+    {
+      "file": "district_east_south.glb",
+      "kind": "district",
+      "packet": {
+        "path": "assets/draco/district_east_south.glb.gz",
+        "codec": "gzip",
+        "bytes": 936065,
+        "sha256": "31c0a7850aede7852ca0108d06078481e2628f1df660c1c24070e57f5199f54b",
+        "decodedBytes": 1053368,
+        "decodedSHA256": "23fa661a94fc829fab53a075462a8b9fde003a3832b0ee58b02ba00ff0c79f68"
+      }
+    },
+    {
+      "file": "district_east_north.glb",
+      "kind": "district",
+      "packet": {
+        "path": "assets/draco/district_east_north.glb.gz",
+        "codec": "gzip",
+        "bytes": 479787,
+        "sha256": "08802b247d244f59fcd05fc15cabd9e1702117573e4b3f5d44659043b6c4c0f1",
+        "decodedBytes": 533932,
+        "decodedSHA256": "9acd91b5f7a3ddab6aec3d90780d87ffe4fde888b86d378d209317126faeaf5c"
+      }
+    },
+    {
+      "file": "municipal.glb",
+      "kind": "architecture",
+      "packet": {
+        "path": "assets/draco/municipal.glb.gz",
+        "codec": "gzip",
+        "bytes": 844659,
+        "sha256": "c580a890bb816998eaca206293f426449b5c0c22177023c34b1e9904c9b454ca",
+        "decodedBytes": 1114964,
+        "decodedSHA256": "8de5821c8deffd60424d5bbde84e3015341fda52007a72f6afcc66c27527daf4"
+      }
+    },
+    {
+      "file": "street_west_south.glb",
+      "kind": "ground",
+      "packet": {
+        "path": "assets/draco/street_west_south.glb.gz",
+        "codec": "gzip",
+        "bytes": 555692,
+        "sha256": "59d2185d1a8b1e59d11bd87e631107e7d69883650f89cc3045f5811d3de92156",
+        "decodedBytes": 576460,
+        "decodedSHA256": "ac0a07c4f4dba2d5e65d4742be93889fd62a5ea17588093aa658c9c7d66d451e"
+      }
+    },
+    {
+      "file": "street_west_north.glb",
+      "kind": "ground",
+      "packet": {
+        "path": "assets/draco/street_west_north.glb.gz",
+        "codec": "gzip",
+        "bytes": 687843,
+        "sha256": "f086563ec37129a9f3fb707975f569700d4c9fe0bf0ea03f75efe2d670df963f",
+        "decodedBytes": 711184,
+        "decodedSHA256": "1bc52e008f8b69bdbdca9674da429818fd455eff310a38b8d626468ee3fec1d8"
+      }
+    },
+    {
+      "file": "street_river_south.glb",
+      "kind": "ground",
+      "packet": {
+        "path": "assets/draco/street_river_south.glb.gz",
+        "codec": "gzip",
+        "bytes": 617381,
+        "sha256": "d983b04fe44429449aa8a2cbc2a2a62176273e55ea28bca5ee04cb4520cf2a73",
+        "decodedBytes": 637432,
+        "decodedSHA256": "d02f2dd5a573b91175c9a6e1a1cca826af88d39b29f58582a812b3756dae3d46"
+      }
+    },
+    {
+      "file": "street_river_north.glb",
+      "kind": "ground",
+      "packet": {
+        "path": "assets/draco/street_river_north.glb.gz",
+        "codec": "gzip",
+        "bytes": 596579,
+        "sha256": "d4008e82715239cdaf1a91d70efe694b85452fbe76f2b528802f744a518a17ac",
+        "decodedBytes": 617924,
+        "decodedSHA256": "e57e66241de0fa74a922a11f930602b54f0cb37df8df36ba7e91dcd9c4378c7c"
+      }
+    },
+    {
+      "file": "street_east_south.glb",
+      "kind": "ground",
+      "packet": {
+        "path": "assets/draco/street_east_south.glb.gz",
+        "codec": "gzip",
+        "bytes": 422072,
+        "sha256": "a0dab89d8c268b0725b39b14e2ac970539efbb55a617c16e4071598caff5ac76",
+        "decodedBytes": 439556,
+        "decodedSHA256": "8616e9dfcd6e7af6076e41260930b4fd2c896eab37ef233e22d6d22377121797"
+      }
+    },
+    {
+      "file": "street_east_north.glb",
+      "kind": "ground",
+      "packet": {
+        "path": "assets/draco/street_east_north.glb.gz",
+        "codec": "gzip",
+        "bytes": 518811,
+        "sha256": "9aaac300a5dda942c79207f37f12d914d8b530867b2a25e76cfd0452a05d2d09",
+        "decodedBytes": 538592,
+        "decodedSHA256": "d760adec0c4c8dcdf47f4c4efddd52df8e41c87cb4b25c44d2966e482e0eb67d"
+      }
+    },
+    {
+      "file": "light_lines.glb",
+      "kind": "architecture",
+      "packet": {
+        "path": "assets/draco/light_lines.glb.gz",
+        "codec": "gzip",
+        "bytes": 150108,
+        "sha256": "d08e1b324490763ac3b53f5e4fc6167ae8562185058f136092fb72eadd173b13",
+        "decodedBytes": 214020,
+        "decodedSHA256": "cbee8491474701bfc0e1c329ebc60e468b326c84d1164914b88d70bfb3bac2e1"
+      }
+    },
+    {
+      "file": "city_life.glb",
+      "kind": "instances",
+      "packet": {
+        "path": "assets/draco/city_life.glb.gz",
+        "codec": "gzip",
+        "bytes": 1334727,
+        "sha256": "db3f874aa2f5492a98b0aac0b6821a40cf40f1ebf4d69a7d9226f6afda8707d7",
+        "decodedBytes": 2417760,
+        "decodedSHA256": "cb8a8244198ef7c7f3253738452237c7fd0a0c25978f4140950949ba6e404bdd"
+      }
+    },
+    {
+      "file": "distant_survey.glb",
+      "kind": "context",
+      "packet": {
+        "path": "assets/draco/distant_survey.glb.gz",
+        "codec": "gzip",
+        "bytes": 17926,
+        "sha256": "d7de239751110745404cb33f658a2c8f4e56b2b158a2230977156eb891ef608e",
+        "decodedBytes": 22488,
+        "decodedSHA256": "1f7c0a2dff01db211b2cadab339b6fa451b2223842fe00db178113a36a3ed3eb"
+      }
+    },
+    {
+      "file": "road_paint.glb",
+      "kind": "ground",
+      "packet": {
+        "path": "assets/draco/road_paint.glb.gz",
+        "codec": "gzip",
+        "bytes": 180834,
+        "sha256": "e9633e99e70e01953987becb6741b1aae68e13f49ea196a46f8c032385a29907",
+        "decodedBytes": 227404,
+        "decodedSHA256": "5f7db610f73044be32adbefc2912f29e6a983d84abd3c9504d24c7ab637a2f1f"
+      }
+    },
+    {
+      "file": "riverfront_detail.glb",
+      "kind": "architecture",
+      "packet": {
+        "path": "assets/draco/riverfront_detail.glb.gz",
+        "codec": "gzip",
+        "bytes": 3172782,
+        "sha256": "3c3bb8aa337c89e3af9e8581eb6162af570f071cd7972f03eedfd94c231227db",
+        "decodedBytes": 4825516,
+        "decodedSHA256": "983eeb4149ceae882d9efb68cd4b66dce051377f0939c4fab9904c6935027815"
+      }
+    }
+  ],
+  "environment": {
+    "sky": {
+      "path": "environment/SH_Blue_Hour_Background_2K.hdr.gz",
+      "codec": "gzip",
+      "bytes": 1895519,
+      "sha256": "8332d3a8d880d523c1a560bd16d65266bdfd3f982d8d4c66c4642ed1afe7cc7d",
+      "decodedBytes": 3196757,
+      "decodedSHA256": "8f73d2dae2ae2e089ed6ae3ac826d88b66684f7774d5ee47bc222f2143041170"
+    },
+    "light": {
+      "path": "environment/SH_Blue_Hour_IBL_512.hdr.gz",
+      "codec": "gzip",
+      "bytes": 192906,
+      "sha256": "9cc2c59e6a430bcaef5478bc2e1fca1a5a704c84964a0b60c1b25770f55fbfd0",
+      "decodedBytes": 302579,
+      "decodedSHA256": "af5a53148be7591169819a8b2baad019eb2a3c42493d11f5eee7b1ad68039652"
+    }
+  }
+}

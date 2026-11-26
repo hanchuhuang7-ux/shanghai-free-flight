@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "source": "03_scenes/SH_Lighting_stage5_Resume_20261122.blend",
+  "source_sha256": "a7d0f802aa10ef5c79eef9276b90b59387673ee8b567c275bb812cc8b41dada5",
+  "light_library": "02_assets/lighting/SH_Landscape_Lighting_v001.blend",
+  "light_library_sha256": "365cddc83976c473ee13cfed214402662782ea98ecb2119acf58360b88fe2464",
+  "blender": "5.3.0",
+  "engine": "Cycles CPU",
+  "threads": 3,
+  "samples": 4,
+  "world": "SH5 • Huangpu | after rain",
+  "source_display_reference": [
+    "AgX",
+    "AgX - High Contrast",
+    -0.05000000074505806
+  ],
+  "input_objects": [
+    "camera"
+  ],
+  "capture_origin_Blender_m": [
+    0,
+    0,
+    35
+  ],
+  "linear_primaries": "sRGB / Rec.709, D65",
+  "encoding": "Radiance RGBE without a display transform",
+  "blender_to_three": [
+    "x",
+    "z",
+    "-y"
+  ],
+  "cardinal_order_from_left_seam": [
+    "west",
+    "north",
+    "east",
+    "south",
+    "west"
+  ],
+  "vertical_order": [
+    "zenith",
+    "horizon",
+    "nadir"
+  ],
+  "orientation_chart_max_axis_error": 0.00836038589477539,
+  "direction_probes": {
+    "east": {
+      "direction_Blender": [
+        0.9889363646507263,
+        0.0,
+        0.14834046363830566
+      ],
+      "hdr_RGB": [
+        0.08001698553562164,
+        0.10282865911722183,
+        0.15359504520893097
+      ],
+      "perspective_RGB": [
+        0.08004546165466309,
+        0.10294332355260849,
+        0.15381143987178802
+      ],
+      "relative_error": 0.0012226508697494864
+    },
+    "north": {
+      "direction_Blender": [
+        0.0,
+        0.9889363646507263,
+        0.14834046363830566
+      ],
+      "hdr_RGB": [
+        0.08292195945978165,
+        0.0930909663438797,
+        0.13428127765655518
+      ],
+      "perspective_RGB": [
+        0.08270972967147827,
+        0.09304963052272797,
+        0.13438071310520172
+      ],
+      "relative_error": 0.0012991479597985744
+    },
+    "west": {
+      "direction_Blender": [
+        -0.9889363646507263,
+        0.0,
+        0.14834046363830566
+      ],
+      "hdr_RGB": [
+        0.21317985653877258,
+        0.14564187824726105,
+        0.16108395159244537
+      ],
+      "perspective_RGB": [
+        0.21141594648361206,
+        0.1452188789844513,
+        0.16030097007751465
+      ],
+      "relative_error": 0.0065320986323058605
+    },
+    "south": {
+      "direction_Blender": [
+        0.0,
+        -0.9889363646507263,
+        0.14834046363830566
+      ],
+      "hdr_RGB": [
+        0.17922556400299072,
+        0.18973635137081146,
+        0.22132617235183716
+      ],
+      "perspective_RGB": [
+        0.18118032813072205,
+        0.1920643150806427,
+        0.22365525364875793
+      ],
+      "relative_error": 0.011066989041864872
+    },
+    "up": {
+      "direction_Blender": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "hdr_RGB": [
+        0.02772234007716179,
+        0.04160306602716446,
+        0.07850546389818192
+      ],
+      "perspective_RGB": [
+        0.027740027755498886,
+        0.04161451756954193,
+        0.07850463688373566
+      ],
+      "relative_error": 0.0002265458315378055
+    },
+    "down": {
+      "direction_Blender": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "hdr_RGB": [
+        0.07996189594268799,
+        0.1037600040435791,
+        0.15560126304626465
+      ],
+      "perspective_RGB": [
+        0.08013847470283508,
+        0.10379353165626526,
+        0.1555458903312683
+      ],
+      "relative_error": 0.0009244271786883473
+    }
+  },
+  "files": {
+    "SH_Blue_Hour_Background_2K.hdr": {
+      "size": [
+        2048,
+        1024
+      ],
+      "bytes": 3196757,
+      "sha256": "8f73d2dae2ae2e089ed6ae3ac826d88b66684f7774d5ee47bc222f2143041170",
+      "RGBE_max_abs_relative_to_pixel_peak": 0.007804917171597481
+    },
+    "SH_Blue_Hour_IBL_512.hdr": {
+      "size": [
+        512,
+        256
+      ],
+      "bytes": 302579,
+      "sha256": "af5a53148be7591169819a8b2baad019eb2a3c42493d11f5eee7b1ad68039652",
+      "RGBE_max_abs_relative_to_pixel_peak": 0.007733916863799095
+    }
+  },
+  "elapsed_seconds": 52.06
+}

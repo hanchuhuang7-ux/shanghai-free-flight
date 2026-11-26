@@ -1,0 +1,11 @@
+上海 · 收官运行库
+
+Three.js r180 使用 MIT 许可。运行时依赖固定在 06_renders/realtime/web/vendor。实现、HDRLoader、GLTFLoader 与 UnrealBloomPass 随包离线运行。Three.js Authors，https://github.com/mrdoob/three.js/tree/r180
+
+Draco 几何编码使用 Blender 自带编码器，浏览器使用 Three.js r180 附带的 Google Draco WebAssembly 解码器。Apache License 2.0 文本保存在 vendor/examples/jsm/libs/draco。https://github.com/google/draco
+
+Windows 视频编码器为 FFmpeg 7.1 essentials build，构建来自 gyan.dev，通过 imageio-ffmpeg 0.6.0 的 win_amd64 轮包分发。原轮包许可及 FFmpeg GNU GPL 文字随 07_tools/vendor/ffmpeg 提供。源代码与构建说明见 https://ffmpeg.org/download.html 和 https://www.gyan.dev/ffmpeg/builds/
+
+江岸、道路和建筑轮廓　© OpenStreetMap contributors，ODbL 1.0。上海数据提取自 Geofabrik。https://www.openstreetmap.org/copyright
+
+地形基于 Copernicus WorldDEM-30。原始许可声明、制作者、下载来源与校验摘要完整保存在 sources.json。各阶段的建筑及照明依据见同目录的 references 文件。HDR 天空由本工程阶段 5 世界着色器重新渲染，实时贴图和全景由本工程数据派生。
